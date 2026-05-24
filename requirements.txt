@@ -1,8 +1,9 @@
-flask==3.0.0
 flask-cors==4.0.0
-pymysql==1.1.0
-scikit-learn
-pandas
-numpy
+flask==3.0.0
+gunicorn
 joblib
+numpy
+pandas
+pymysql==1.1.0
 python-dotenv
+scikit-learn== 1.6.1
